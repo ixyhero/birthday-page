@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palju õnne sünnipäevaks ✨</title>
+  <meta name="description" content="Eriline sünnipäevaleht neoonesteetikaga, muusika, mälestuste ja heade soovidega." />
+  <meta name="theme-color" content="#040713" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Orbitron:wght@700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+
+<body>
+  <!-- ===== TERE TULEMAST (võimaldab autoplay) ===== -->
+  <div class="welcome-overlay" id="welcomeOverlay">
+    <div class="welcome-card">
+      <span class="welcome-eyebrow">kingitus sulle</span>
+      <h2 class="welcome-title">Enne kui sisse astud…</h2>
+      <p class="welcome-text">
+        Keera heli valjemaks, hinga sügavalt ja vajuta, et alustada.
+      </p>
+      <button class="btn btn-primary welcome-btn" id="welcomeBtn" type="button">
+        ▶ Astu sisse
+      </button>
+      <p class="welcome-hint">Muusika algab koos sinuga</p>
+    </div>
+  </div>
+
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+  <div class="bg-glow glow-3" aria-hidden="true"></div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="inicio">
+    <div class="topbar">
+      <div class="brand">Neon Pidu</div>
+
+      <nav class="nav-links" aria-label="Lehe osad">
+        <a href="#inicio">Avaleht</a>
+        <a href="#mensaje">Sõnum</a>
+        <a href="#galeria">Galerii</a>
+        <a href="#video">Klipid</a>
+        <a href="#musica">Muusika</a>
+        <a href="#frases">Mõtted</a>
+        <a href="#eriline">Eriline</a>
+      </nav>
+
+      <button
+        id="musicToggle"
+        class="music-toggle"
+        type="button"
+        aria-pressed="false"
+        aria-label="Esita või peata muusika"
+      >
+        ♫ Muusika
+      </button>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">ela neoonvalguses</p>
+
+        <h1>Palju õnne sünnipäevaks</h1>
+
+        <p class="lead">
+          Veel üks aasta energiat, sära, ilusat kaost ja väärtuslikke mälestusi.
+          See päev väärib intensiivset, isikupärast ja valgust täis meeleolu.
+        </p>
+
+        <div class="countdown" id="countdown" role="timer" aria-live="off">
+          <div class="countdown-item">
+            <span id="days">--</span>
+            <small>päeva</small>
+          </div>
+          <div class="countdown-item">
+            <span id="hours">--</span>
+            <small>tundi</small>
+          </div>
+          <div class="countdown-item">
+            <span id="minutes">--</span>
+            <small>min</small>
+          </div>
+          <div class="countdown-item">
+            <span id="seconds">--</span>
+            <small>sek</small>
+          </div>
+        </div>
+
+        <p id="countdown-message" class="countdown-message" hidden></p>
+
+        <div class="cta-row">
+          <button id="celebrate" class="btn btn-primary" type="button">
+            🎉 Tähistame
+          </button>
+          <a class="btn btn-secondary" href="#mensaje">Loe sõnumit</a>
+          <a class="btn btn-secondary" href="#galeria">Vaata mälestusi</a>
+        </div>
+
+        <figure class="letter-frame">
+          <img
+            class="photo-letter"
+            src="assets/img/carta.png"
+            alt="Käsitsi kirjutatud sünnipäevakiri"
+          />
+          <figcaption class="letter-badge">💌 Kiri</figcaption>
+        </figure>
+      </div>
+
+      <aside class="hero-card reveal" aria-label="Peafoto">
+        <span class="card-badge">⚡ Küberpunk-režiim</span>
+          <!-- Nimi foto kohal -->
+        <p class="hero-name">NAO</p>
+
+
+        <div class="photo-frame">
+          <img
+            class="photo-main"
+            src="assets/img/foto-principal.jpg"
+            alt="Sünnipäevalapse peafoto"
+          />
+          <span class="halo" aria-hidden="true"></span>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== SÕNUM ===== -->
+    <section id="mensaje" class="message reveal">
+      <div class="section-heading">
+        <h2>Sõnum</h2>
+        <p class="section-subtitle">Väike meeldetuletus sellest, kui eriline sa oled</p>
+      </div>
+
+      <div class="message-box">
+        <p>
+          Olgu see uus aasta täis rohkem naeru, rohkem seiklusi ja rohkem põhjusi,
+          miks rõõmuga edasi kasvada. Sa oled uskumatu inimene, täis valgust, annet
+          ja isiksust, mis muudab kõik intensiivsemaks ja elavamaks.
+        </p>
+        <p>
+          Olgu iga unistus, mida sa endas kannad, teoks ning viigu iga sinu samm sind
+          ilusamate, tõelisemate ja unustamatumate hetkede poole. Täna ja alati —
+          olgu elu sulle endiselt puhta energia kingitus.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== GALERÍA (64 cuadros) ===== -->
+<section id="galeria" class="gallery reveal">
+  <div class="section-heading">
+    <h2>mälestused sinu kõrval, igavesti</h2>
+    <p class="section-subtitle">mälu 67 kaadris</p>
+  </div>
+
+  <div class="gallery-grid gallery-grid--many">
+    <figure class="gallery-item"><img src="assets/img/foto.01.png" alt="Recuerdo 01" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.02.png" alt="Recuerdo 02" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.03.png" alt="Recuerdo 03" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.04.png" alt="Recuerdo 04" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.05.png" alt="Recuerdo 05" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.06.png" alt="Recuerdo 06" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.07.png" alt="Recuerdo 07" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.08.png" alt="Recuerdo 08" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.09.png" alt="Recuerdo 09" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.010.png" alt="Recuerdo 010" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.011.png" alt="Recuerdo 011" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.012.png" alt="Recuerdo 012" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.013.png" alt="Recuerdo 013" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.014.png" alt="Recuerdo 014" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.015.png" alt="Recuerdo 015" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.016.png" alt="Recuerdo 016" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.017.png" alt="Recuerdo 017" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.018.png" alt="Recuerdo 018" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.019.png" alt="Recuerdo 019" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.020.png" alt="Recuerdo 020" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.021.png" alt="Recuerdo 021" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.022.png" alt="Recuerdo 022" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.023.png" alt="Recuerdo 023" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.024.png" alt="Recuerdo 024" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.025.png" alt="Recuerdo 025" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.026.png" alt="Recuerdo 026" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.027.png" alt="Recuerdo 027" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.028.png" alt="Recuerdo 028" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.029.png" alt="Recuerdo 029" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.030.png" alt="Recuerdo 030" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.031.png" alt="Recuerdo 031" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.032.png" alt="Recuerdo 032" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.033.png" alt="Recuerdo 033" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.034.png" alt="Recuerdo 034" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.035.png" alt="Recuerdo 035" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.036.png" alt="Recuerdo 036" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.037.png" alt="Recuerdo 037" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.038.png" alt="Recuerdo 038" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.039.png" alt="Recuerdo 039" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.040.png" alt="Recuerdo 040" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.041.png" alt="Recuerdo 041" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.042.png" alt="Recuerdo 042" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.043.png" alt="Recuerdo 043" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.044.png" alt="Recuerdo 044" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.045.png" alt="Recuerdo 045" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.046.png" alt="Recuerdo 046" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.047.png" alt="Recuerdo 047" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.048.png" alt="Recuerdo 048" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.049.png" alt="Recuerdo 049" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.050.png" alt="Recuerdo 050" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.051.png" alt="Recuerdo 051" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.052.png" alt="Recuerdo 052" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.053.png" alt="Recuerdo 053" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.054.png" alt="Recuerdo 054" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.055.png" alt="Recuerdo 055" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.056.png" alt="Recuerdo 056" loading="lazy"></figure>
+   <figure class="gallery-item"><img src="assets/img/foto.057.png" alt="Recuerdo 057" loading="lazy"></figure>
+    <figure class="gallery-item"><img src="assets/img/foto.058.png" alt="Recuerdo 058" loading="lazy"></figure>
+     <figure class="gallery-item"><img src="assets/img/foto.059.png" alt="Recuerdo 059" loading="lazy"></figure>
+      <figure class="gallery-item"><img src="assets/img/foto.060.png" alt="Recuerdo 060" loading="lazy"></figure>
+       <figure class="gallery-item"><img src="assets/img/foto.061.png" alt="Recuerdo 061" loading="lazy"></figure>
+        <figure class="gallery-item"><img src="assets/img/foto.062.png" alt="Recuerdo 062" loading="lazy"></figure>
+         <figure class="gallery-item"><img src="assets/img/foto.063.png" alt="Recuerdo 063" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/foto.064.png" alt="Recuerdo 064" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/foto.065.png" alt="Recuerdo 065" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/foto.066.png" alt="Recuerdo 066" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/foto.067.png" alt="Recuerdo 067" loading="lazy"></figure>
+          <figure class="gallery-item"><img src="assets/img/foto.068.png" alt="Recuerdo 068" loading="lazy"></figure>
+  
+    
+    
+    
+  </div>
+</section>
+
+     <!-- ===== CLIPS (6 locales + 6 YouTube) ===== -->
+
+           <div class="video-grid">
+        <!-- ===== VIDEO ESPECIAL: destacado, arranca en 4:55 ===== -->
+        <div class="video-card video-card--special">
+          <span class="video-badge badge-special">💫Vaata seda; see suhe meenutab mulle meid</span>
+          <div
+            class="yt-facade"
+            data-yt="_lbUI8lxBLM"
+            data-start="295"
+            data-thumb="https://img.youtube.com/vi/_lbUI8lxBLM/hqdefault.jpg"
+          >
+            <button class="yt-play" type="button" aria-label="Reproducir video especial">▶</button>
+          </div>
+        </div>
+
+        <!-- ...aquí siguen tus otras tarjetas (clip-01, ID_VIDEO_1, etc.)... -->
+    <section id="video" class="video-section reveal">
+      <div class="section-heading">
+        <h2>Klipid</h2>
+        <p class="section-subtitle">Sinu epiliste hetkede reel</p>
+      </div>
+
+      <div class="video-grid">
+        <div class="video-card">
+          <span class="video-badge badge-local">💫 Eriline hetk</span>
+          <video controls preload="none" poster="assets/img/poster-01.webp">
+            <source src="assets/video/clip-01.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="HWInvtXstpU" data-thumb="assets/img/thumb-01.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-local">⚡ Üllatusklipp</span>
+          <video controls preload="none" poster="assets/img/poster-02.webp">
+            <source src="assets/video/clip-02.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="Suo3HEFnJVc" data-thumb="assets/img/thumb-02.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-local">⚡ Üllatusklipp</span>
+          <video controls preload="none" poster="assets/img/poster-03.webp">
+            <source src="assets/video/clip-03.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="WQeygs0jB1M" data-thumb="assets/img/thumb-03.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-local">⚡ Üllatusklipp</span>
+          <video controls preload="none" poster="assets/img/poster-04.webp">
+            <source src="assets/video/clip-04.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="U0nYPFeDvC0" data-thumb="assets/img/thumb-04.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-local">⚡ Üllatusklipp</span>
+          <video controls preload="none" poster="assets/img/poster-05.webp">
+            <source src="assets/video/clip-05.MOV" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="Iwk_pFmk4Us" data-thumb="assets/img/thumb-05.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-local">⚡ Üllatusklipp</span>
+          <video controls preload="none" poster="assets/img/poster-06.webp">
+            <source src="assets/video/clip-06.MOV" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="video-card">
+          <span class="video-badge badge-yt">🎬 Pikk hetk</span>
+          <div class="yt-facade" data-yt="81HB8HOJUn4" data-thumb="assets/img/thumb-06.webp">
+            <button class="yt-play" type="button" aria-label="Reproducir video">▶</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- ===== MUUSIKA (10 lugu) ===== -->
+    <section id="musica" class="music-section reveal">
+      <div class="section-heading">
+        <h2>Muusika</h2>
+        <p class="section-subtitle">Laulud, mis meenutavad mulle sind</p>
+      </div>
+
+      <div class="music-player">
+        <div class="now-playing">
+          <div class="now-playing-info">
+            <span class="now-playing-label">Praegu mängib</span>
+            <h3 class="now-playing-title" id="nowPlayingTitle">Lugu 01</h3>
+            <p class="now-playing-artist" id="nowPlayingArtist">—</p>
+          </div>
+
+          <div class="now-playing-controls">
+            <button class="player-btn" id="prevBtn" type="button" aria-label="Eelmine lugu">⏮</button>
+            <button class="player-btn player-btn--main" id="playPauseBtn" type="button" aria-label="Esita või peata">❚❚</button>
+            <button class="player-btn" id="nextBtn" type="button" aria-label="Järgmine lugu">⏭</button>
+          </div>
+        </div>
+
+        <div class="progress-bar" id="progressBar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <ul class="playlist" id="playlist"></ul>
+      </div>
+    </section>
+
+    <!-- ===== FRASES ===== -->
+    <section id="frases" class="quotes reveal">
+      <div class="section-heading">
+        <h2>minu lubadused, igaveseks</h2>
+        <p class="section-subtitle">Väikesed ilusad asjad, mida meeles pidada</p>
+      </div>
+
+      <div class="quote-grid">
+        <blockquote>Sinu kõrval on elu palju parem ja ma tahan sinu olemasolu rõõmuga tähistada.
+          Olen sind kogu selle aja igatsenud; palun anna mulle andeks, et olen sulle valetanud, sind reetnud või sulle valu põhjustanud.
+        </blockquote>
+        <blockquote>kogu siirusega Aitäh, et oled mu ainus ja parim sõber siinses laias maailmas; oled ainus, kelle ma leidsin. Ma lihtsalt tahan, et sa oleksid õnnelik ja et sul läheks alati hästi.</blockquote>
+        <blockquote>Sa tähendad mulle kõike.Luban jääda, kui ka sina jääd – see on meie lubadus. Mul on veel pikk elu ees, et olla koos sinuga.</blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <p>ixy armastab sind väga</p>
+    <p>14/12</p>
+    <p><span id="year"></span></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- Audio oculto para el botón de música del topbar (ya no es el principal) -->
+  <audio id="bg-audio" preload="none" loop></audio>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+    defer
+  ></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+  <footer class="footer reveal">
+    <p></p>
+    <p><span id="year"></span></p>
+  </footer>
+
+ 
+
+      <!-- ===== ERILINE LUGU (cancion-011.mp3) ===== -->
+      <section id="eriline" class="special-song reveal">
+        <div class="section-heading">
+          <h2>Eriline lugu</h2>
+          <p class="section-subtitle">See üks laul, mis ütleb kõik, mida sõnad ei suuda</p>
+        </div>
+
+        <div class="special-card">
+          <span class="special-badge">💫 Ainult sulle</span>
+          <h3 class="special-title">Sinu eriline lugu</h3>
+          <p class="special-text">
+            Vajuta play ja lase sellel laulul rääkida minu eest.
+            See on ainus lugu, mis mängib ainult siis, kui sina seda soovid.
+          </p>
+
+          <div class="special-controls">
+            <button
+              class="player-btn player-btn--main"
+              id="specialPlayBtn"
+              type="button"
+              aria-label="Esita eriline lugu"
+            >
+              ▶
+            </button>
+          </div>
+
+          <div class="progress-bar" id="specialProgressBar">
+            <div class="progress-fill" id="specialProgressFill"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer reveal">
+    <p>Tehtud armastusega ühe uskumatu, ägeda ja ülitarga inimese jaoks. Palju õnne 19. sünnipäevaks!!!
+    </p>
+    <p><span id="year"></span></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Suurendatud foto">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Sulge">×</button>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+  </div>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"
+    defer
+  ></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
